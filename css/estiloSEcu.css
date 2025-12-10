@@ -1,0 +1,538 @@
+/* ==================================== */
+/* VARIABLES Y ESTILOS GLOBALES     */
+/* ==================================== */
+
+:root {
+    --primary-pink: #fffdb5; /* Rosa primario (casi amarillo pálido) */
+    --light-pink: #ffd1dc;  /* Rosa claro */
+    --dark-pink: #f765a6;   /* Rosa oscuro / fuerte */
+    --gold: #dfbe51;        /* Dorado / Amarillo mostaza */
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-gray);
+}
+
+/* Título principal de la página (usado en el Hero) */
+.main-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    color: var(--white);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 3rem;
+    text-align: center;
+    letter-spacing: 1px;
+}
+/* ==================================== */
+/* ESTILOS DE HERO SECTION              */
+/* ==================================== */
+
+.hero-section {
+    background: linear-gradient(rgba(255, 105, 180, 0.8), rgba(255, 105, 180, 0.8)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    padding: 4rem 0;
+}
+
+.hero-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.diagrama-contexto {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.diagrama-contexto:hover {
+    transform: scale(1.02);
+}
+
+/* ==================================== */
+/* ESTILOS DE IMÁGENES Y DIAGRAMAS      */
+/* ==================================== */
+
+/* Contenedor principal de imágenes */
+.imagen-container {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.imagen {
+    background-color: var(--light-pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    border: 3px solid transparent;
+}
+
+.imagen:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border-color: var(--dark-pink);
+}
+
+/* Estilo para imágenes grandes (Casos 1 y 2) */
+.imagen-grande {
+    padding: 50px;
+    min-height: 500px;
+}
+
+.imagen-grande img {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Etiquetas para las imágenes */
+.imagen-label {
+    color: var(--white);
+    font-weight: 600;
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    padding: 0.8rem 1.5rem;
+    background: rgba(247, 101, 166, 0.9);
+    border-radius: 25px;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+/* ==================================== */
+/* SECCIÓN DE ACONTECIMIENTOS           */
+/* ==================================== */
+
+.events-section {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--light-pink), var(--white));
+}
+
+.events-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--dark-pink);
+    margin-bottom: 3rem;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.event-card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--dark-pink);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-left-color: var(--gold);
+}
+
+.event-icon {
+    background: linear-gradient(135deg, var(--dark-pink), var(--primary-pink));
+    color: var(--white);
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.event-content h6 {
+    color: var(--dark-pink);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.event-content p {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ==================================== */
+/* MEDIA QUERIES (RESPONSIVE)           */
+/* ==================================== */
+
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+        padding: 2rem 0;
+        min-height: auto;
+    }
+    
+    .hero-section img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .events-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .event-card {
+        padding: 1.2rem;
+    }
+    
+    .events-title {
+        font-size: 1.8rem;
+    }
+    
+    /* Responsive Images */
+    .imagen {
+        padding: 30px;
+        margin-bottom: 1.5rem;
+    }
+    
+    .imagen-grande {
+        padding: 35px;
+        min-height: 400px;
+    }
+    
+    .imagen-grande img {
+        max-height: 300px;
+    }
+    
+    .imagen-extra-grande {
+        padding: 40px;
+        min-height: 450px;
+    }
+    
+    .imagen-extra-grande img {
+        max-height: 350px;
+    }
+    
+    .imagen-label {
+        font-size: 1.1rem;
+        padding: 0.6rem 1.2rem;
+    }
+    
+    .mb-4 {
+        margin-bottom: 2rem !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .event-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .event-icon {
+        align-self: center;
+    }
+    
+    /* Responsive Images (continuación) */
+    .imagen {
+        padding: 20px;
+    }
+    
+    .imagen-grande {
+        padding: 25px;
+        min-height: 300px;
+    }
+    
+    .imagen-grande img {
+        max-height: 200px;
+    }
+    
+    .imagen-extra-grande {
+        padding: 30px;
+        min-height: 350px;
+    }
+    
+    .imagen-extra-grande img {
+        max-height: 250px;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .imagen-label {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+}
+
+/* ==================================== */
+/* ESTILOS PARA TEXTO QUE APARECE AL HOVER */
+/* ==================================== */
+
+.image-hover-text {
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+    background-color: rgba(255, 209, 220, 0.95); /* light-pink con transparencia */
+    border-radius: 15px;
+    padding: 0 20px;
+    margin-top: 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--dark-pink);
+}
+
+.imagen-container:hover + .image-hover-text,
+.image-hover-text:hover {
+    opacity: 1;
+    visibility: visible;
+    max-height: 500px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.image-hover-text p {
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.image-hover-text p:first-child {
+    font-weight: 600;
+    color: var(--dark-pink);
+}
+
+/* Efecto de transición suave para la imagen cuando se hace hover */
+.imagen-container:hover .imagen {
+    border-color: var(--gold);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Alternativa: Texto que aparece directamente sobre la imagen */
+.imagen-extra-grande {
+    position: relative;
+}
+
+.imagen-extra-grande .overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(247, 101, 166, 0.9);
+    color: white;
+    padding: 15px;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all 0.3s ease;
+    border-radius: 0 0 12px 12px;
+}
+
+.imagen-extra-grande:hover .overlay-text {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==================================== */
+/* MEDIA QUERIES PARA TEXTO HOVER       */
+/* ==================================== */
+
+@media (max-width: 768px) {
+    .image-hover-text p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .imagen-container:hover + .image-hover-text,
+    .image-hover-text:hover {
+        max-height: 600px;
+        padding: 15px;
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .image-hover-text p {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+    
+    .imagen-container:hover + .image-hover-text,
+    .image-hover-text:hover {
+        max-height: 700px;
+        padding: 10px;
+        margin-top: 10px;
+    }
+}
+
+
+/* ==================================== */
+/* AJUSTES DE ESPACIADO                */
+/* ==================================== */
+
+/* Reduce el padding superior del hero-section */
+.hero-section {
+    background: linear-gradient(rgba(255, 105, 180, 0.8), rgba(255, 105, 180, 0.8)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: auto; /* Cambiado de 80vh a auto */
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    padding: 2rem 0; /* Reducido de 4rem 0 */
+}
+
+/* Reduce el margin-bottom del título */
+.main-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    color: var(--white);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 1.5rem; /* Reducido de 3rem */
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Reduce el padding del contenedor de la imagen */
+.imagen {
+    background-color: var(--light-pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px; /* Reducido */
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    border: 3px solid transparent;
+}
+
+/* Ajusta el espacio entre la imagen y el texto hover */
+.imagen-container {
+    margin-bottom: 0.5rem; /* Reducido */
+}
+
+/* ==================================== */
+/* TEXTO HOVER - ESPACIADO REDUCIDO    */
+/* ==================================== */
+
+.image-hover-text {
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+    background-color: rgba(255, 209, 220, 0.95);
+    border-radius: 15px;
+    padding: 0 15px; /* Reducido */
+    margin-top: 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--dark-pink);
+}
+
+.imagen-container:hover + .image-hover-text,
+.image-hover-text:hover {
+    opacity: 1;
+    visibility: visible;
+    max-height: 450px; /* Reducido */
+    padding: 15px; /* Reducido */
+    margin-top: 10px; /* Reducido */
+}
+
+.image-hover-text p {
+    color: #333;
+    font-size: 0.95rem; /* Ligeramente más pequeño */
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 10px; /* Reducido */
+}
+
+/* ==================================== */
+/* RESPONSIVE CON ESPACIOS REDUCIDOS   */
+/* ==================================== */
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 1.5rem 0; /* Más reducido en móviles */
+    }
+    
+    .main-title {
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin-bottom: 1rem; /* Más reducido en móviles */
+    }
+    
+    .imagen {
+        padding: 10px;
+    }
+    
+    .imagen-container {
+        margin-bottom: 0.25rem;
+    }
+    
+    .imagen-container:hover + .image-hover-text,
+    .image-hover-text:hover {
+        max-height: 550px;
+        padding: 12px;
+        margin-top: 8px;
+    }
+    
+    .image-hover-text p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 1rem 0; /* Aún más reducido */
+    }
+    
+    .main-title {
+        font-size: 1.8rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .imagen {
+        padding: 8px;
+    }
+    
+    .imagen-container:hover + .image-hover-text,
+    .image-hover-text:hover {
+        max-height: 650px;
+        padding: 10px;
+        margin-top: 5px;
+    }
+}

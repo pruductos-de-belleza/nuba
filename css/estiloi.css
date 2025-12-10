@@ -1,0 +1,200 @@
+/* ==================================== */
+/* VARIABLES Y ESTILOS GLOBALES     */
+/* ==================================== */
+
+:root {
+    --primary-pink: #fffdb5; /* Rosa primario (casi amarillo pálido) */
+    --light-pink: #ffd1dc;  /* Rosa claro */
+    --dark-pink: #f765a6;   /* Rosa oscuro / fuerte */
+    --gold: #dfbe51;        /* Dorado / Amarillo mostaza */
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-gray);
+}
+
+/* Estilo para botones primarios */
+.btn-primary {
+    background-color:var(--dark-pink);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-pink);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+/* ==================================== */
+/* ESTILOS DE HERO SECTION (INTEGRANTES)*/
+/* ==================================== */
+
+.hero-section {
+    background: linear-gradient(rgba(255, 105, 180, 0.8), rgba(255, 105, 180, 0.8)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+}
+
+/* Título principal con efecto gradiente */
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    background: linear-gradient(45deg, var(--white), var(--light-pink));
+    /* Aplica el gradiente al texto */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: var(--light-pink);
+    font-weight: 300;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+/* Estilos de la tarjeta contenedora de la lista de integrantes */
+.integrantes-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.integrantes-icon {
+    font-size: 3rem;
+    color: var(--dark-pink);
+    margin-bottom: 0.5rem;
+}
+
+.integrantes-subtitle {
+    font-size: 0.8rem;
+    color: var(--dark-pink);
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.integrantes-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.integrante-item {
+    display: flex;
+    align-items: center;
+    background: var(--white);
+    padding: 0.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--dark-pink);
+}
+
+.integrante-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border-left-color: var(--gold);
+}
+
+.integrante-avatar {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--dark-pink), var(--primary-pink));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.5rem;
+    flex-shrink: 0;
+}
+
+.integrante-avatar i {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.integrante-info {
+    text-align: left;
+    flex: 1;
+}
+
+.integrante-info h4 {
+    color: var(--dark-pink);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.integrante-info p {
+    color: #666;
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+    }
+    
+    .integrantes-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .integrante-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem 1rem;
+    }
+    
+    .integrante-avatar {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .integrante-info {
+        text-align: center;
+    }
+    
+    .integrante-info h4 {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .integrantes-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .integrante-avatar {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .integrante-avatar i {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowUp - Tu tienda de maquillaje</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/estiloMarco.css">
+    <link rel="stylesheet" href="../css/estiloNF.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#" title="Volver a la página principal">
+            <i class="bi bi-palette2 me-2"><img src="../img/logo.png" alt="GlowUp" height="40"></i>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html" title="Página principal de nuestra web.">
+                        Inicio 
+                    </a>
+                </li>
+                
+                <li class="nav-item dropdown" title="Modelos y diagramas del análisis tradicional de sistemas.">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownAnalisis" data-bs-toggle="dropdown">
+                        Análisis Estructurado 
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownAnalisis">
+                        <li>
+                            <a class="dropdown-item" href="../paginas/modeloambiental.html" title="Contexto y límites del sistema con su entorno.">
+                                Modelo Ambiental
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="../paginas/modeloComportamiento.html" title="Descripción de cómo actúa el sistema internamente (Diagramas de Flujo de Datos, etc.).">
+                                Modelo de Comportamiento
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="../paginas/modeloPOO.html" title="Conceptos de Clases, Objetos, Herencia y Polimorfismo.">
+                        Modelo Orientado a Objetos
+                    </a>
+                </li>
+                
+                <li class="nav-item dropdown" title="Fases y artefactos clave para el desarrollo de software iterativo e incremental.">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownDiagramas" data-bs-toggle="dropdown">
+                        Proceso Racional Unificado (RUP)
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownDiagramas">
+                        <li>
+                            <a class="dropdown-item" href="../paginas/casosUso.html" title="Representación de las funcionalidades del sistema y sus actores.">
+                                Diagrama de Casos de Uso
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="../paginas/dseuencia.html" title="Muestra la interacción y orden temporal de los objetos.">
+                                Diagrama de Secuencia
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="../paginas/productos.html" title="Lista de artefactos y entregables generados durante el proyecto.">
+                        Productos 
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../paginas/marcoTeorico.html" title="Documentación de la base conceptual y referencias del proyecto.">
+                        Marco Teórico 
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://drive.google.com/file/d/1JWVxVxDFgs6bXVc2J_j2esgIXTKvhXoV/view?usp=drivesdk" title="Guía visual paso a paso sobre el funcionamiento del sistema o temas clave.">
+                        Video Tutorial 
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="../paginas/integrantes.html" title="Información y datos de contacto del equipo de desarrollo.">
+                        <i class="bi bi-people-fill me-1"></i> Contactos 
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="d-flex">
+                <a href="#" class="nav-link me-3" title="Buscar contenido en el sitio"><i class="bi bi-search"></i></a>
+                <a href="#" class="nav-link me-3" title="Acceder a tu perfil o cuenta"><i class="bi bi-person"></i></a>
+                <a href="#" class="nav-link" title="Ver los artículos en tu carrito de compras"><i class="bi bi-bag"></i></a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="col-12 text-center mb-4">
+                <div class="col-12 text-center mb-5">
+                    <h1 class="main-title">MARCO TEORICO</h1>
+                </div>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h5 class="hero-title">1. Análisis Estructurado</h5>
+                    <p class="concept-card">El Análisis Estructurado es una metodología sistemática y gráfica utilizada 
+                    para comprender y modelar los requisitos de un sistema, ya sea manual o automatizado. Su objetivo es 
+                    generar las especificaciones funcionales (el "qué" debe hacer el sistema) utilizando herramientas visuales 
+                    como los Diagramas de Flujo de Datos, lo que asegura que el proceso de desarrollo o modificación posterior esté 
+                    basado en un entendimiento claro y libre de ambigüedades.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="imagen">
+                        <img src="../img/Analysis_Model_Objects.jpg" alt="Análisis Estructurado" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Modelos Ambiental y Comportamiento -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-start">
+                <!-- PRIMERA COLUMNA - Modelo Ambiental -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h5 class="hero-title">1.1 Modelo Ambiental</h5>
+                    <div class="concept-card">
+                        <ul>
+                            <li>Declaración de Propósitos
+                                <ul>
+                                    <li><strong>¿Qué es?</strong> Es la descripción inicial y concisa del problema que el nuevo sistema debe resolver.</li>
+                                    <li><strong>Propósito:</strong> Sirve como la base y justificación para todo el proyecto.</li>
+                                    <li><strong>Cómo se hace:</strong> Generalmente es un párrafo corto que identifica la necesidad.</li>
+                                </ul>
+                            </li>
+                            <li>Diagrama de Contexto
+                                <ul>
+                                    <li><strong>¿Qué es?</strong> Es el primer y más alto nivel de un Diagrama de Flujo de Datos (DFD).</li>
+                                    <li><strong>Componentes Clave:</strong>
+                                        <ul>
+                                            <li>Una única burbuja (Proceso 0)</li>
+                                            <li>Entidades Externas</li>
+                                            <li>Flujos de Datos</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>Lista de Acontecimientos
+                                <ul>
+                                    <li>¿Qué es? Es una lista narrativa de los estímulos del mundo exterior.</li>
+                                    <li>Propósito: Identificar de manera exhaustiva todas las funciones primarias.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <div class="imagen">
+                            <img src="../img/modeloAmbiental.jpg" alt="Modelo Ambiental" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SEGUNDA COLUMNA - Modelo Comportamiento -->
+                <div class="col-lg-6">
+                    <h5 class="hero-title">1.2 Modelo Comportamiento</h5>
+                    <div class="concept-card">
+                        <p>El Modelo de Comportamiento es la segunda fase del Análisis Estructurado, cuyo propósito es modelar y detallar la lógica interna del sistema.</p>
+                        <ul>
+                            <li>
+                                <h6>Diagrama de Flujo de Datos (DFD)</h6>
+                                <ul>
+                                    <li>Definición: Modelo gráfico que muestra el movimiento y la transformación lógica de la información.</li>
+                                    <li>
+                                        <div class="image-hover-container large mt-3 mb-3">
+                                            <img src="../img/componentes.png" alt="Componentes DFD" class="img-fluid">
+                                            <div class="image-hover-text">
+                                                Los componentes principales de un DFD incluyen: Procesos, Flujos de Datos, Almacenes y Entidades Externas.
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <h6>Diagrama Entidad Relación</h6>
+                                <ul>
+                                    <li>Definición: Modelo gráfico que describe la estructura conceptual de los datos.</li>
+                                    <li>
+                                        <div class="image-hover-container medium mt-2 mb-2">
+                                            <img src="../img/erd-chart.jpg" alt="Diagrama ER" class="img-fluid">
+                                            <div class="image-hover-text">
+                                                El Modelo Entidad-Relación (MER) representa las entidades, sus atributos y las relaciones.
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <h6>Diccionario de Datos</h6>
+                                <ul>
+                                    <li>Definición: Repositorio centralizado de documentación.</li>
+                                    <li>
+                                        <div class="image-hover-container medium mt-2 mb-2">
+                                            <img src="../img/dicionario.jpeg" alt="Diccionario de Datos" class="img-fluid">
+                                            <div class="image-hover-text">
+                                                Contiene definiciones precisas de todos los elementos de datos.
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Modelo Orientado a Objetos - CORREGIDA -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2 class="hero-title">2. Modelo Orientado a Objetos</h2>
+                </div>
+            </div>
+            
+            <div class="row mb-4">
+                <div class="col-lg-12">
+                    <p class="hero-subtitle">La Tecnología Orientada a Objetos (OO) es una metodología de desarrollo de software que busca crear programas de manera práctica y 
+                        productiva modelando el problema mediante conceptos del mundo real (objetos) en lugar de estructuras de computadora. Se basa en 
+                        sólidos principios de ingeniería, conocidos como el Modelo de Objetos, que incluyen la Abstracción, la Encapsulación y la Jerarquía. 
+                        Para el desarrollo, esta tecnología se implementa a través del Análisis Orientado a Objetos (AOO), el Diseño Orientado a Objetos 
+                        (DOO) y la Programación Orientada a Objetos (POO).</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Columna Izquierda -->
+                <div class="col-lg-6 mb-4">
+                    <!-- Objeto -->
+                    <div class="concept-card">
+                        <h3>Objeto</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/perro.png" alt="Ejemplo de Objeto" class="img-fluid">
+                            <div class="image-hover-text">Objeto: Instancia concreta de una clase con atributos y comportamientos específicos</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es una instancia concreta de una clase. Es el elemento fundamental que existe en el programa.</li>
+                            <li><strong>Analogía:</strong> Es un coche específico (tu coche rojo de 2020), un perro específico (tu mascota, Fido).</li>
+                            <li><strong>Puntual:</strong> Es una cosa con características (datos) y acciones (comportamiento).</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Clase -->
+                    <div class="concept-card">
+                        <h3>Clase</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/clase.png" alt="Ejemplo de Clase" class="img-fluid">
+                            <div class="image-hover-text">Clase: Plantilla o molde que define la estructura y comportamiento de los objetos</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es la plantilla, molde o plano que define la estructura y el comportamiento (características y acciones) que tendrán todos los objetos de ese tipo.</li>
+                            <li><strong>Analogía:</strong> Es el diseño general de "Coche", el concepto de "Perro". No es el objeto en sí, sino lo que define cómo se crea.</li>
+                            <li><strong>Puntual:</strong> Es el tipo o categoría de los objetos.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Agregación -->
+                    <div class="concept-card">
+                        <h3>Agregación</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/agregacion.png" alt="Diagrama de Agregación" class="img-fluid" height="100px">
+                            <div class="image-hover-text">Agregación: Relación débil todo-parte donde la parte puede existir independientemente</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es una relación de "todo-parte" débil donde un objeto es parte de otro, pero puede existir por sí mismo fuera de ese todo.</li>
+                            <li><strong>Analogía:</strong> Un motor (la parte) pertenece a un coche (el todo). Si el coche se destruye, el motor puede ser sacado e instalado en otro vehículo; el motor no depende del coche para existir.</li>
+                            <li><strong>Puntual:</strong> Una relación donde la parte puede sobrevivir al todo.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Composición -->
+                    <div class="concept-card">
+                        <h3>Composición</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/compocion.png" alt="Diagrama de Composición" class="img-fluid">
+                            <div class="image-hover-text">Composición: Relación fuerte todo-parte donde la parte depende completamente del todo</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es una relación de "todo-parte" fuerte donde el objeto parte no puede existir sin el objeto todo.</li>
+                            <li><strong>Analogía:</strong> Las ruedas (las partes) de un patinete de juguete (el todo). Si destruyes el patinete, las ruedas pierden su sentido y se destruyen con él.</li>
+                            <li><strong>Puntual:</strong> Una relación donde la parte es destruida si el todo desaparece (dependencia total).</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Columna Derecha -->
+                <div class="col-lg-6 mb-4">
+                    <!-- Asociación -->
+                    <div class="concept-card">
+                        <h3>Asociación</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/asociacion.png" alt="Diagrama de Asociación" class="img-fluid">
+                            <div class="image-hover-text">Asociación: Relación básica entre clases que interactúan entre sí</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es la relación más general y básica que indica que dos o más clases están conectadas y se comunican o interactúan entre sí.</li>
+                            <li><strong>Analogía:</strong> Un Cliente (clase) "realiza" (asociación) un Pedido (clase). La conexión es necesaria para el negocio.</li>
+                            <li><strong>Puntual:</strong> Una conexión simple y bidireccional entre dos clases.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Herencia -->
+                    <div class="concept-card">
+                        <h3>Herencia</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/herencia.png" alt="Diagrama de Herencia" class="img-fluid">
+                            <div class="image-hover-text">Herencia: Mecanismo donde una clase adquiere características de otra clase</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es el mecanismo que permite a una clase (subclase o hija) adquirir automáticamente las características y acciones de otra clase (superclase o padre).</li>
+                            <li><strong>Analogía:</strong> Un "Perro" (clase hija) hereda automáticamente las características de "Mamífero" (clase padre), como tener pelo y ser de sangre caliente.</li>
+                            <li><strong>Puntual:</strong> Una clase reutiliza y extiende las propiedades de otra.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Generalización -->
+                    <div class="concept-card">
+                        <h3>Generalización</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/generalizacion.jpg" alt="Diagrama de Generalización" class="img-fluid">
+                            <div class="image-hover-text">Generalización: Proceso de crear una clase padre a partir de clases hijas comunes</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es el proceso de identificar las características comunes entre varias clases para crear una nueva clase superior (padre) y abstracta.</li>
+                            <li><strong>Analogía:</strong> Miras las clases "Gato", "Perro" y "Vaca", y te das cuenta de que todos tienen patas y son de sangre caliente. Los generalizas creando la clase "Mamífero".</li>
+                            <li><strong>Puntual:</strong> El movimiento ascendente en la jerarquía (de lo específico a lo general).</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Especialización -->
+                    <div class="concept-card">
+                        <h3>Especialización</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/especializacion.jpeg" alt="Diagrama de Especialización" class="img-fluid">
+                            <div class="image-hover-text">Especialización: Proceso de crear clases hijas específicas a partir de una clase padre</div>
+                        </div>
+                        <ul>
+                            <li><strong>Definición:</strong> Es el proceso inverso a la generalización; se trata de crear una clase hija a partir de una clase padre, añadiéndole características únicas que la hacen más específica.</li>
+                            <li><strong>Analogía:</strong> Tomas la clase "Vehículo" y creas la clase hija "Autobús", añadiendo la característica específica "Capacidad de pasajeros > 20".</li>
+                            <li><strong>Puntual:</strong> El movimiento descendente en la jerarquía (de lo general a lo específico).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Proceso Racional Unificado - COMPLETADA -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2 class="hero-title">3. Proceso Racional Unificado (RUP)</h2>
+                </div>
+            </div>
+            
+            <div class="row mb-4">
+                <div class="col-lg-12">
+                    <p class="hero-subtitle">El Proceso Racional Unificado (RUP) es una metodología de desarrollo de software que organiza el trabajo 
+                        de manera estructurada mediante roles, artefactos, actividades y flujos de trabajo. A diferencia del enfoque tradicional, 
+                        RUP es iterativo e incremental, lo que significa que el sistema se construye en pequeños avances sucesivos.</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Columna Izquierda - Introducción -->
+                <div class="col-lg-6 mb-4">
+                    <div class="concept-card">
+                        <h3>Características Principales</h3>
+                        <ul>
+                            <li><strong>Enfoque iterativo:</strong> El desarrollo se divide en pequeñas iteraciones con objetivos específicos.</li>
+                            <li><strong>Basado en casos de uso:</strong> Los requisitos se capturan y organizan mediante casos de uso.</li>
+                            <li><strong>Dirigido por arquitectura:</strong> La arquitectura del sistema guía el desarrollo desde las primeras fases.</li>
+                            <li><strong>Centrado en riesgos:</strong> Se identifican y mitigan los riesgos desde el inicio del proyecto.</li>
+                            <li><strong>Uso de UML:</strong> Emplea el Lenguaje Unificado de Modelado para documentar el sistema.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="concept-card">
+                        <h3>Fases del RUP</h3>
+                        <ul>
+                            <li><strong>Inicio (Concepción):</strong> Se define la visión del proyecto, alcance inicial y viabilidad.</li>
+                            <li><strong>Elaboración:</strong> Se establece la arquitectura base, casos de uso principales y plan detallado.</li>
+                            <li><strong>Construcción:</strong> Se desarrolla el sistema completo de manera iterativa.</li>
+                            <li><strong>Transición:</strong> Se entrega el producto a los usuarios finales y se brinda soporte.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Columna Derecha - Casos de Uso -->
+                <div class="col-lg-6 mb-4">
+                    <div class="concept-card">
+                        <h3>Casos de Uso en RUP</h3>
+                        <div class="image-hover-container medium mt-2 mb-2">
+                            <img src="../img/diagramas-de-casos-de-uso..jpg" alt="Diagrama de Casos de Uso" class="img-fluid">
+                            <div class="image-hover-text">Casos de Uso: Representan las interacciones entre los actores y el sistema para lograr un objetivo específico</div>
+                        </div>
+                        <ul>
+                            <li><strong>Caso de Uso de Negocio:</strong> Describe procesos reales de la organización sin referirse a tecnología.</li>
+                            <li><strong>Caso de Uso de Sistema:</strong> Especifica funcionalidad concreta que el software debe proporcionar.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="concept-card">
+                        <h3>Beneficios del RUP</h3>
+                        <ul>
+                            <li>Reducción de riesgos mediante iteraciones tempranas</li>
+                            <li>Mayor calidad del producto final</li>
+                            <li>Mejor control y seguimiento del proyecto</li>
+                            <li>Reutilización de componentes y conocimiento</li>
+                            <li>Adaptabilidad a cambios en los requisitos</li>
+                            <li>Mejor comunicación entre equipos y stakeholders</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="concept-card">
+                        <h3>Disciplinas del RUP</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h5>Disciplinas de Desarrollo</h5>
+                                <ul>
+                                    <li><strong>Modelado de Negocio</strong> - Entender y documentar procesos del negocio</li>
+                                    <li><strong>Requisitos</strong> - Capturar y documentar lo que el sistema debe hacer</li>
+                                    <li><strong>Análisis y Diseño</strong> - Traducir requisitos en especificaciones técnicas</li>
+                                    <li><strong>Implementación</strong> - Programar y construir el sistema</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h5>Disciplinas de Soporte</h5>
+                                <ul>
+                                    <li><strong>Pruebas</strong> - Verificar que el sistema cumple con los requisitos</li>
+                                    <li><strong>Despliegue</strong> - Entregar el sistema a los usuarios finales</li>
+                                    <li><strong>Gestión de Configuración</strong> - Controlar cambios en el sistema</li>
+                                    <li><strong>Gestión del Proyecto</strong> - Planificar y controlar el proyecto</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-1 col-md-6 mb-4">
+                    <img class="imagenFuuter" src="../img/Umsa-logo.svg.png" alt="Logo UMSA" class="img-fluid">
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <p>Universidad Mayor de San Andrés</p>
+                    <p>Carrera de Informática</p>
+                    <p>Análisis y Diseño de Sistemas</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Newsletter</h5>
+                    <p>Suscríbete para recibir ofertas exclusivas y novedades sobre nuevos productos.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2023 GlowUp. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

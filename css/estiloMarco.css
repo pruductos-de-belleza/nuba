@@ -1,0 +1,412 @@
+/* ==================================== */
+/* VARIABLES Y ESTILOS GLOBALES     */
+/* ==================================== */
+
+:root {
+    --primary-pink: #fffdb5; /* Rosa primario (casi amarillo pálido) */
+    --light-pink: #ffd1dc;  /* Rosa claro */
+    --dark-pink: #f765a6;   /* Rosa oscuro / fuerte */
+    --gold: #dfbe51;        /* Dorado / Amarillo mostaza */
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-gray);
+}
+
+/* Título principal de la página (dentro del hero) */
+.main-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    color: var(--white);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 2rem;
+    text-align: center;
+    letter-spacing: 1px;
+}
+/* ==================================== */
+/* ESTILOS DE HERO SECTION (MODELO AMBIENTAL) */
+/* ==================================== */
+
+.hero-section {
+    background: linear-gradient(rgba(255, 105, 180, 0.8), rgba(255, 105, 180, 0.8)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    padding: 4rem 0;
+}
+
+.hero-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.diagrama-contexto {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.diagrama-contexto:hover {
+    transform: scale(1.02);
+}
+
+/* ==================================== */
+/* SECCIÓN DE ACONTECIMIENTOS           */
+/* ==================================== */
+
+.events-section {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--light-pink), var(--white));
+}
+
+.events-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--dark-pink);
+    margin-bottom: 3rem;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.event-card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--dark-pink);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-left-color: var(--gold);
+}
+
+.event-icon {
+    background: linear-gradient(135deg, var(--dark-pink), var(--primary-pink));
+    color: var(--white);
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.event-content h6 {
+    color: var(--dark-pink);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.event-content p {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ==================================== */
+/* MEDIA QUERIES (RESPONSIVE)           */
+/* ==================================== */
+
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+        padding: 2rem 0;
+        min-height: auto;
+    }
+    
+    .hero-section img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .events-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .event-card {
+        padding: 1.2rem;
+    }
+    
+    .events-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .event-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .event-icon {
+        align-self: center;
+    }
+}
+/* ==================================== */
+/* ESTILOS PARA EL HOVER DE IMÁGENES    */
+/* ==================================== */
+
+.image-hover-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.image-hover-container img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    display: block;
+}
+
+.image-hover-container:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.8);
+}
+
+.image-hover-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(rgba(255, 182, 193, 0.95), rgba(255, 105, 180, 0.95));
+    color: white;
+    padding: 20px;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    border-radius: 0 0 10px 10px;
+}
+
+.image-hover-container:hover .image-hover-text {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Tamaños específicos para las imágenes */
+.image-hover-container.large {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.image-hover-container.medium {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Para dispositivos móviles */
+@media (max-width: 768px) {
+    .image-hover-text {
+        position: relative;
+        opacity: 1;
+        transform: translateY(0);
+        background: linear-gradient(rgba(255, 182, 193, 0.9), rgba(255, 105, 180, 0.9));
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 15px;
+    }
+    
+    .image-hover-container:hover img {
+        transform: none;
+        filter: none;
+    }
+    
+    .image-hover-text {
+        font-size: 0.85rem;
+        padding: 12px;
+    }
+}
+/* ==================================== */
+/* ESTILOS PARA IMÁGENES EN LÍNEA CON HOVER - SOLO IMAGEN VISIBLE */
+/* ==================================== */
+
+.inline-image-container {
+    position: relative;
+    display: inline-block;
+    margin: 0 10px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.inline-image-container img {
+    width: 180px; /* Tamaño un poco más grande para mejor visualización */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    display: block; /* Cambiado a block para mejor control */
+}
+
+/* Efecto de hover en la imagen */
+.inline-image-container:hover img {
+    transform: scale(1.08);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    filter: brightness(0.9);
+}
+
+/* Texto que aparece SOLO al hacer hover */
+.inline-image-text {
+    position: absolute;
+    bottom: calc(100% + 10px); /* Aparece arriba de la imagen */
+    left: 50%;
+    transform: translateX(-50%) scale(0.95);
+    background: linear-gradient(135deg, var(--dark-pink), var(--primary-pink));
+    color: white;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    width: 280px; /* Ancho fijo para mejor formato */
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    z-index: 1000; /* Alto z-index para que esté por encima de todo */
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* Triángulo indicador */
+.inline-image-text::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 8px;
+    border-style: solid;
+    border-color: var(--dark-pink) transparent transparent transparent;
+}
+
+/* Mostrar texto al hacer hover */
+.inline-image-container:hover .inline-image-text {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) scale(1);
+}
+
+/* Para asegurar que el contenedor no afecte el flujo del texto */
+.inline-image-container {
+    line-height: normal;
+}
+
+/* Ajuste para listas */
+li .inline-image-container {
+    margin: 5px 10px;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .inline-image-container img {
+        width: 140px;
+    }
+    
+    .inline-image-text {
+        width: 200px;
+        font-size: 0.8rem;
+        padding: 10px;
+        bottom: calc(100% + 8px);
+    }
+}
+
+@media (max-width: 576px) {
+    .inline-image-container img {
+        width: 120px;
+    }
+    
+    .inline-image-text {
+        width: 180px;
+        font-size: 0.75rem;
+        padding: 8px;
+    }
+}
+/* ==================================== */
+/* ESTILOS PARA COLUMNAS CON SEPARACIÓN */
+/* ==================================== */
+
+/* Para las secciones principales */
+section .row > div {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Para las columnas de contenido */
+
+
+/* Separación específica para las columnas del marco teórico */
+.hero-section .col-lg-6:not(:last-child) {
+    border-right: 2px dashed black;
+    margin-right: -1px; /* Para compensar el borde */
+}
+
+/* Para el contenido de los modelos */
+.hero-section .col-lg-6 > .hero-subtitle {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--white);
+}
+
+/* Para los concept cards en modelo orientado a objetos */
+.concept-card {
+    background: linear-gradient(135deg, #f5218b 0%, #e43ca4 100%);
+    border: 1px solid var(--light-pink);
+    border-top: 4px solid var(--dark-pink);
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.concept-card:hover {
+    box-shadow: 0 8px 25px rgba(247, 101, 166, 0.15);
+    transform: translateY(-5px);
+}
+
+.concept-card h3 {
+    color: var(--white);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
